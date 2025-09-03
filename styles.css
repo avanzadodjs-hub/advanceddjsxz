@@ -1,0 +1,70 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Arial', sans-serif;
+  color: white;
+  text-align: center;
+  background: url('../assets/img/portada.png') no-repeat center center/cover;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.5);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-size: 3em;
+  background: linear-gradient(90deg, fuchsia, cyan);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h2 {
+  font-size: 2.5em;
+  background: linear-gradient(90deg, white, cyan);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-top: 10px;
+}
+
+.buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 15px 30px;
+  border-radius: 30px;
+  border: none;
+  font-size: 1.2em;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+.whatsapp { background: #25D366; color: white; }
+.instagram { background: #E1306C; color: white; }
+.email { background: #4285F4; color: white; }
+
+.play-btn {
+  margin-top: 20px;
+  padding: 15px 40px;
+  font-size: 1.5em;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  background: linear-gradient(90deg, #ff00cc, #3333ff);
+  color: white;
+  transition: transform 0.2s;
+}
+
+.play-btn:hover { transform: scale(1.1); }
